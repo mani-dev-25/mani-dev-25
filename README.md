@@ -1,185 +1,185 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0D1117,50:172554,100:0891B2&text=Manikandan%20A&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=ASPIRING%20AI%20ENGINEER&descSize=17&descAlignY=65&animation=fadeIn" width="100%" alt="Manikandan banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=130&color=0D1117&text=MANIKANDAN%20A&fontColor=E6EDF3&fontSize=42&fontAlign=50&fontAlignY=48&animation=fadeIn" width="100%" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=700&color=58A6FF&center=true&vCenter=true&width=650&height=38&lines=AI+ENGINEER+IN+PROGRESS;Building+%7C+Learning+%7C+Solving;Java+%2B+Python+%2B+Generative+AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=35&lines=Java+%7C+Python+%7C+Generative+AI;Building+AI-powered+applications;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;1000%2B+DSA+Problems+Challenge+%E2%80%A2+2027" alt="Animated headline"/>
-
-<br/>
-
-*Computer Science Engineering · 3rd Year*
-
-</div>
-
----
-
-## About Me
-
-I'm a Computer Science Engineering student working towards becoming an AI Engineer.
-
-I enjoy exploring new technologies, solving coding problems, and turning what I learn into practical projects.
-
-- **Focus:** Artificial Intelligence & Generative AI
-- **Programming:** Java and Python
-- **Currently exploring:** RAG, LLMs and AI application development
-- **Problem solving:** LeetCode & takeUforward
-- **2027 mission:** 1,000+ coding problems
-
----
-
-## What I'm Learning
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python&theme=dark" alt="Java and Python"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-Exploring-2563EB?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/RAG-Learning-0891B2?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/LLMs-Exploring-7C3AED?style=flat-square"/>
+<sub>COMPUTER SCIENCE · ENGINEERING JOURNAL · 2027</sub>
 
 </div>
 
 <br/>
 
-### Artificial Intelligence
-
-Learning to build applications using LLMs, retrieval systems, embeddings, and Generative AI.
-
-### Data Structures & Algorithms
-
-Practicing Java problem-solving and following a structured takeUforward roadmap.
-
-### Project Development
-
-Building practical applications to apply concepts and learn beyond tutorials.
-
 ---
 
-## Projects
+### 01 — INTRODUCTION
 
-### DjangoDesk
+Hi, I'm **Manikandan** — a Computer Science Engineering student working towards becoming an AI Engineer.
 
-**AI assistant for Django developers**
+I'm interested in building intelligent applications, understanding how things work under the hood, and improving my problem-solving skills through consistent practice.
 
-A RAG-based assistant using Django documentation, focused on Django ORM performance and security.
-
-<details>
-<summary>What I worked on</summary>
-
-- Documentation collection and processing
-- Document parsing and ingestion pipeline
-- LLM gateway with fallback handling
-- Background ingestion workflows
-- Retrieval-based question answering
-
-</details>
-
-**Stack**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis&theme=dark" alt="DjangoDesk stack"/>
+```text
+CURRENT DIRECTION
+────────────────────────────────────
+  AI / Generative AI
+  Data Structures & Algorithms
+  Backend & AI application development
+  Building practical projects
+```
 
 <br/>
 
-[Explore DjangoDesk →](https://github.com/mani-dev-25/prince28-dev11-djangodesk)
+### 02 — IN THE LAB
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 365 Days of DSA
+**01 / ARTIFICIAL INTELLIGENCE**
 
-**2027 · 1,000+ problems challenge**
+Exploring how AI systems are built and how LLMs can be used in real applications.
 
-A year-long commitment to become stronger at problem-solving through consistent practice.
+`GenAI` · `RAG` · `LLMs` · `Embeddings`
 
-- 365 days of coding
-- 1,000+ problems target
-- Java as my primary DSA language
-- Following takeUforward
-- Practicing on LeetCode
+</td>
+<td width="50%" valign="top">
 
-**Focus**
+**02 / PROBLEM SOLVING**
 
-`Problem solving` · `Patterns` · `Consistency` · `Revision`
+Developing strong DSA fundamentals through Java and a structured roadmap.
 
----
+`Java` · `LeetCode` · `takeUforward`
 
-## Technology
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 03 — SELECTED WORK
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+**PROJECT 01 &nbsp; / &nbsp; AI · RAG**
+
+# DjangoDesk
+
+An AI assistant for Django developers. Built around Django documentation with a focus on ORM performance and security.
+
+<sub>PYTHON &nbsp; / &nbsp; FASTAPI &nbsp; / &nbsp; POSTGRESQL &nbsp; / &nbsp; REDIS &nbsp; / &nbsp; RAG</sub>
+
+<br/>
+
+<a href="https://github.com/mani-dev-25/prince28-dev11-djangodesk">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+**PROJECT 02 &nbsp; / &nbsp; DSA · YEAR-LONG CHALLENGE**
+
+# 365 / 1000
+
+A year of consistent coding. My 2027 goal is to solve 1,000+ problems while mastering DSA patterns using Java.
+
+<sub>JAVA &nbsp; / &nbsp; LEETCODE &nbsp; / &nbsp; TAKEUFORWARD &nbsp; / &nbsp; DAILY PRACTICE</sub>
+
+<br/>
+
+<a href="https://github.com/mani-dev-25/365-days-of-dsa-1000-problems">FOLLOW THE CHALLENGE ↗</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 04 — TOOLKIT
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
 
 <br/><br/>
 
-### Frameworks & Databases
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql&theme=dark" alt="Frameworks and databases"/>
+<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql,postgres,redis" />
 
 <br/><br/>
 
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 
 </div>
 
----
+<br/>
 
-## LeetCode
+### 05 — 2027 / THE MISSION
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/mk_legend_25_?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="480" alt="LeetCode statistics"/>
-
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=580&height=40&lines=365+DAYS;1000%2B+PROBLEMS;ONE+LANGUAGE%3A+JAVA;NO+ZERO+PROGRESS" />
 
 </div>
 
----
+| | TARGET |
+|:--|--:|
+| Coding days | 365 |
+| Problems | 1,000+ |
+| Main language | Java |
+| Roadmap | takeUforward |
+| Priority | Pattern recognition & revision |
 
-## GitHub Activity
+<sub>Not just collecting submissions. Learning to solve unfamiliar problems independently.</sub>
+
+<br/>
+
+### 06 — LEETCODE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&bg_color=0D1117&color=94A3B8&line=38BDF8&point=FFFFFF&area=true&area_color=164E63&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub activity graph"/>
+<a href="https://leetcode.com/u/mk_legend_25_/">
+
+<img src="https://leetcard.jacoblin.cool/mk_legend_25_?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="460" alt="LeetCode stats"/>
+
+</a>
 
 </div>
 
----
+<br/>
 
-## Contribution Snake
+### 07 — ACTIVITY LOG
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&bg_color=0D1117&color=8B949E&line=58A6FF&point=C9D1D9&area=true&area_color=1D4ED8&hide_border=true" width="100%" alt="GitHub activity"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
+<br/>
+
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&height=30&lines=Always+learning.+Always+building.;One+commit+at+a+time." alt="Footer animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=500&height=30&lines=Building+my+future%2C+one+commit+at+a+time." />
 
 <br/><br/>
 
-### Connect With Me
-
-<a href="https://github.com/mani-dev-25">GitHub</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/mani-kandan-2527-/">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="https://leetcode.com/u/mk_legend_25_/">LeetCode</a>
+<a href="https://github.com/mani-dev-25">GITHUB</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mani-kandan-2527-/">LINKEDIN</a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://leetcode.com/u/mk_legend_25_/">LEETCODE</a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0891B2,50:172554,100:0D1117" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=75&section=footer&color=0:0D1117,50:172554,100:2563EB" width="100%"/>
 
 </div>
