@@ -98,23 +98,24 @@ A year of consistent coding. My 2027 goal is to solve 1,000+ problems while mast
 
 <br/>
 
-### 04 — TOOLKIT
+## Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+### Languages
+<img src="https://skillicons.dev/icons?i=java,python&theme=dark" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql,postgres,redis" />
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,redis&theme=dark" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" />
 
 </div>
-
-<br/>
 
 ### 05 — 2027 / THE MISSION
 
