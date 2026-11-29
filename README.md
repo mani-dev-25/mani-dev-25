@@ -225,10 +225,9 @@ My goal for 2027 is to consistently practice Data Structures & Algorithms, impro
 
 ## GitHub Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&theme=github-compact&hide_border=true&area=true" width="100%" />
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mani-dev-25&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" />
+</p>
 
 ---
 
