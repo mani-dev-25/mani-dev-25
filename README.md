@@ -1,177 +1,73 @@
-
 <div align="center">
 
 # Manikandan A
 
-### Aspiring AI Engineer
+### Aspiring AI Engineer · 3rd Year Computer Science Engineering
 
-<img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=40&lines=Java+%7C+Python+%7C+Generative+AI;Building+projects+and+solving+problems;Learning+to+build+intelligent+systems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=Building+LLM+backends+with+Python+%2B+FastAPI;Solving+DSA+problems+in+Java;Next+up%3A+retrieval+for+DjangoDesk" alt="Building LLM backends in Python, solving DSA in Java" />
 
-**Computer Science Engineering · 3rd Year**
-
-</div>
-
-<br/>
-
----
-
-## About Me
-
-I'm a Computer Science Engineering student working towards becoming an AI Engineer.
-
-My interests are in Artificial Intelligence, problem-solving, and building practical software. I enjoy learning new technologies by implementing them in real projects.
-
-<br/>
-
-- **Programming:** Java, Python
-- **Focus:** AI, GenAI, RAG, LLMs
-- **Problem Solving:** LeetCode & DSA
-- **2027 Goal:** 1,000+ coding problems
-
-<br/>
-
----
-
-## What I'm Working On
-
-<br/>
-
-### Artificial Intelligence
-
-Learning how AI applications work and building projects around LLMs and Retrieval-Augmented Generation.
-
-<br/>
-
-### Data Structures & Algorithms
-
-Practicing problem-solving in Java and following a structured takeUforward roadmap.
-
-<br/>
-
-### Project Development
-
-Building practical applications to apply concepts beyond tutorials.
-
-<br/>
-
----
-
-## Projects
-
-<br/>
-
-### DjangoDesk
-
-**An AI assistant for Django developers**
-
-A RAG-based assistant using Django documentation, focused on Django ORM performance and security.
-
-**Built with:** Python · FastAPI · PostgreSQL · Redis · RAG
-
-[View Project →](https://github.com/mani-dev-25/prince28-dev11-djangodesk)
-
-<br/><br/>
-
-### 365 Days of DSA
-
-**My 2027 coding challenge**
-
-A year-long challenge to strengthen problem-solving through daily practice and structured learning.
-
-- 365 days of coding
-- 1,000+ problems
-- Java
-- takeUforward roadmap
-
-[View Challenge →](https://github.com/mani-dev-25/365-days-of-dsa-1000-problems)
-
-<br/>
-
----
-
-## Tech Stack
-
-<br/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mani-kandan-2527-/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-mk__legend__25__-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/mk_legend_25_/)
 
 </div>
 
-<br/>
+I like learning by shipping: real APIs with tests, CI/CD and the failure cases handled. Right now that means **LLM applications in Python** and **problem solving in Java**.
 
----
+## 🚀 Featured Project
 
-## LeetCode
+### [DjangoDesk](https://github.com/mani-dev-25/prince28-dev11-djangodesk)
+
+**A backend for a Django ORM assistant**, being built to answer from the official docs with runnable code and the SQL it produces.
+
+[![CI](https://github.com/mani-dev-25/prince28-dev11-djangodesk/actions/workflows/ci.yml/badge.svg)](https://github.com/mani-dev-25/prince28-dev11-djangodesk/actions/workflows/ci.yml)
+[![CD](https://github.com/mani-dev-25/prince28-dev11-djangodesk/actions/workflows/cd.yml/badge.svg)](https://github.com/mani-dev-25/prince28-dev11-djangodesk/actions/workflows/cd.yml)
+
+| What's built | How it works |
+|---|---|
+| **LLM gateway** | Gemini with Groq fallback, retries with backoff, circuit breaker |
+| **Streaming chat** | Token-by-token responses over server-sent events |
+| **Cost tracking** | Tokens, latency and cost (₹) recorded for LLM calls |
+| **Ingestion pipeline** | Background jobs on Redis, with a dead-letter view for failures |
+| **Polite downloader** | Respects `robots.txt`, rate-limited and resumable |
+| **Quality** | Unit and integration tests, Ruff, Docker, GitHub Actions |
+
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Redis` `Docker`
+
+**Next:** retrieval (RAG) over the ingested documentation.
+
+**[Live app](https://djangodesk-iagt.onrender.com)** · **[Source code](https://github.com/mani-dev-25/prince28-dev11-djangodesk)**
+
+## 🎯 2027 Challenge: 365 Days of DSA
+
+**1,000+ problems in Java**, following the takeUforward roadmap. Starts 1 January 2027.
 
 <div align="center">
 
-<br/>
-
-<img src="https://leetcard.jacoblin.cool/mk_legend_25_?theme=dark&font=baloo&ext=heatmap" width="480"/>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/mk_legend_25_/">View my LeetCode profile →</a>
-
-<br/><br/>
+<a href="https://leetcode.com/u/mk_legend_25_/">
+  <img src="https://leetcard.jacoblin.cool/mk_legend_25_?theme=dark&font=Fira%20Code&ext=heatmap" width="500" alt="LeetCode stats for mk_legend_25_" />
+</a>
 
 </div>
 
----
+## 🛠️ Tech Stack
 
-## GitHub Activity
+| Area | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,js,html,css" height="40" alt="Java, Python, JavaScript, HTML, CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,django" height="40" alt="FastAPI, Django" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode" height="40" alt="Git, GitHub, GitHub Actions, Docker, VS Code" /> |
 
-<div align="center">
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area=true&hide_border=true" width="100%"/>
-
-<br/><br/>
-
-</div>
-
----
-
-## Contribution Snake
+## 🐍 Contributions
 
 <div align="center">
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<br/><br/>
-
-</div>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
+</picture>
 
 <br/>
-
-<div align="center">
-
-## Connect With Me
-
-<br/>
-
-<a href="https://github.com/mani-dev-25">GitHub</a>
-&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/mani-kandan-2527-/">LinkedIn</a>
-&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/mk_legend_25_/">LeetCode</a>
-
-<br/><br/>
 
 *Learning consistently. Building practically.*
 
