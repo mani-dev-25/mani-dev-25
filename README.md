@@ -1,196 +1,164 @@
 
-<!-- ================================================== -->
-<!--              MANIKANDAN | PROFILE README             -->
-<!-- ================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=MANIKANDAN&fontSize=70&color=0:0D1117,50:6C00FF,100:00F5FF&stroke=00F5FF&strokeWidth=2&fontColor=FFFFFF&animation=fadeIn&desc=AI%20ENGINEER%20IN%20THE%20MAKING&descAlignY=75&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Manikandan%20A&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20Engineer&descSize=20&descAlignY=60" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+AI+Engineer;Java+%7C+Python+%7C+Generative+AI;Learning+DSA+one+problem+at+a+time;Building+real-world+AI+projects" alt="Typing animation"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&multiline=false&repeat=true&width=850&height=55&lines=%3E+Initializing+Manikandan.exe...;%3E+Aspiring+AI+Engineer+%F0%9F%A4%96;%3E+Java+%7C+Python+%7C+GenAI;%3E+Building+intelligent+systems...;%3E+365+Days.+1000%2B+Problems.+One+Mission." alt="Animated Typing" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=mani-dev-25&label=PROFILE%20SCANS&color=6C00FF&style=flat-square" />
-<img src="https://img.shields.io/github/followers/mani-dev-25?label=NETWORK&style=flat-square&color=00F5FF" />
-<img src="https://img.shields.io/github/stars/mani-dev-25?label=REPOSITORY%20STARS&style=flat-square&color=6C00FF" />
+<img src="https://komarev.com/ghpvc/?username=mani-dev-25&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-<div align="center">
+## 👋 About Me
 
-# `WHOAMI`
+I'm a Computer Science Engineering student passionate about Artificial Intelligence, problem-solving, and building useful software.
 
-</div>
-
-```bash
-┌──[ MANIKANDAN@AI-LAB ]
-└─$ whoami
-
-> Computer Science Engineering Student
-> Aspiring AI Engineer
-> Java DSA | Python | Generative AI
-> Building. Learning. Experimenting.
-> Mission: Become an engineer who builds intelligent systems.
-```
-
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-### `> SYSTEM PROFILE`
-
-- 🎓 CSE Student | 3rd Year
+- 🎓 3rd-year Computer Science Engineering student
 - 🤖 Aspiring AI Engineer
-- 🧠 Exploring GenAI, RAG & LLMs
-- ☕ Java for DSA & problem solving
-- 🐍 Python for AI & backend
-- ⚡ Building projects, not just tutorials
-- 🎯 2027: 1000+ coding problems
-
-<br clear="right"/>
+- 💻 Practicing Data Structures & Algorithms using Java
+- 🐍 Exploring Python, Generative AI, RAG & LLMs
+- 🚀 Interested in building practical AI-powered applications
+- 📈 Working towards solving 1000+ coding problems in 2027
+- ⚡ Learning, building, and improving every day
 
 ---
+
+## 🧰 Tech Stack
 
 <div align="center">
 
-# `TECH STACK // EQUIPPED`
+### Languages
 
-### LANGUAGES
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=light" />
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" />
+### Frameworks, Databases & Tools
 
-### AI • BACKEND • DATABASE
-
-<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql&theme=dark" />
-
-### TOOLS • ENVIRONMENT
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,mongodb,mysql,git,github,docker,vscode&theme=light" />
 
 </div>
 
+### Currently Learning
+
+<p align="center">
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-Learning-007ACC?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLMs-Exploring-00A67D?style=flat-square"/>
+<img src="https://img.shields.io/badge/DSA-Java-ED8B00?style=flat-square"/>
+</p>
+
 ---
 
-# `PROJECTS // DEPLOYED THOUGHTS`
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
+
+<a href="https://github.com/mani-dev-25/prince28-dev11-djangodesk">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mani-dev-25&repo=prince28-dev11-djangodesk&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
 
 ### 🤖 DjangoDesk
 
-**AI assistant for Django developers**
+An AI-powered assistant designed to help Django developers using official documentation and Retrieval-Augmented Generation (RAG).
 
-A RAG-based assistant built around Django documentation, with a focus on ORM performance and security.
+- Django documentation-based knowledge
+- Focus on ORM performance and security
+- AI-powered documentation retrieval and answers
 
-`Python` `FastAPI` `RAG` `LLMs` `PostgreSQL`
-
-<a href="https://github.com/mani-dev-25/prince28-dev11-djangodesk">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00F5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%">
-
-### ⚔️ 1000+ DSA Challenge
-
-**365 Days of Problem Solving**
-
-A year-long mission to master DSA using Java, following a structured roadmap.
-
-`Java` `LeetCode` `takeUforward` `Consistency`
-
-<a href="https://github.com/mani-dev-25/365-days-of-dsa-1000-problems">
-<img src="https://img.shields.io/badge/ENTER_THE_CHALLENGE-6C00FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+**Tech:** Python · FastAPI · PostgreSQL · RAG · LLMs
 
 ---
 
+### 💻 365 Days of DSA — 1000+ Problems
+
+My upcoming year-long coding challenge focused on improving problem-solving and mastering Data Structures & Algorithms.
+
+- 365 days of consistent coding
+- 1000+ problem-solving goal
+- Java as my primary language
+- Structured learning with takeUforward
+
+**Tech:** Java · LeetCode · DSA
+
+🔗 [View Coding Journey](https://github.com/mani-dev-25/365-days-of-dsa-1000-problems)
+
+---
+
+## 📅 2027 — My Coding Goal
+
 <div align="center">
 
-# `MISSION 2027 // 1000+ DSA`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=365+Days+of+Consistency;1000%2B+Problems+to+Solve;Java+DSA+Mastery;No+Zero+Days." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=365+Days+of+Coding;1000%2B+Problems;Mastering+DSA+with+Java;Consistency+Over+Motivation" />
 
 </div>
 
-<table align="center">
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/DAILY-CODE-00F5FF?style=for-the-badge"/>
-<br/><b>Practice Every Day</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/TARGET-1000%2B-6C00FF?style=for-the-badge"/>
-<br/><b>Problems</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/LANGUAGE-JAVA-FF6B00?style=for-the-badge"/>
-<br/><b>Primary DSA Language</b>
-</td>
-</tr>
-</table>
+| Goal | Target |
+|---|---|
+| Coding days | 365 |
+| Problems | 1000+ |
+| Main language | Java |
+| Roadmap | takeUforward |
+| Platform | LeetCode |
 
-> `STATUS:` Preparing for the 2027 challenge. The mission begins January 1.
+> Consistency over motivation. Progress over perfection.
 
 ---
 
+## 📊 GitHub Statistics
+
 <div align="center">
 
-# `GITHUB // ANALYTICS`
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mani-dev-25&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mani-dev-25&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=6C00FF&text_color=FFFFFF&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mani-dev-25&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mani-dev-25&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=mani-dev-25&hide_border=true&background=0D1117&ring=6C00FF&fire=00F5FF&currStreakLabel=00F5FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+<img src="https://streak-stats.demolab.com?user=mani-dev-25&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-# `ACTIVITY // LIVE FEED`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&bg_color=0D1117&color=00F5FF&line=6C00FF&point=00F5FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
 ---
 
-## `ACHIEVEMENTS // UNLOCKED & LOADING`
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=mani-dev-25&theme=matrix&no-frame=true&no-bg=true&column=6" width="100%" />
+<img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>
 
 ---
 
-## `CONNECT // ESTABLISH CONNECTION`
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/mani-dev-25">
-<img src="https://img.shields.io/badge/GITHUB-ESTABLISHED-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LEETCODE-CHALLENGE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="YOUR_LEETCODE_URL">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
@@ -199,10 +167,8 @@ A year-long mission to master DSA using Java, following a structured roadmap.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=4000&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=Keep+building.+Keep+breaking.+Keep+learning.;The+next+version+of+me+is+under+development." />
+### 💫 Building today. Becoming better tomorrow.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C00FF,100:00F5FF&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
 
 </div>
-
-<!-- SYSTEM END // MANIKANDAN -->
