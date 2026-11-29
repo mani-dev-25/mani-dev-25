@@ -227,19 +227,16 @@ My goal for 2027 is to consistently practice Data Structures & Algorithms, impro
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&bg_color=0D1117&color=94A3B8&line=38BDF8&point=E2E8F0&area=true&area_color=164E63&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub activity graph"/>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-dev-25&theme=github-compact&hide_border=true&area=true" width="100%" />
 </div>
 
 ---
 
 ## Contribution Snake
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mani-dev-25/mani-dev-25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
 
 ---
 
